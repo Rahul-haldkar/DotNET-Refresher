@@ -1,0 +1,13 @@
+@baseUrl = http://localhost:5090
+
+### First five requests should be allowed (default limit 5 per 60 seconds)
+GET {{baseUrl}}/api/ratelimit/check/client-A?maxRequests=5&windowSeconds=60
+
+### Repeat this request until the limit is exceeded; then expect HTTP 429
+GET {{baseUrl}}/api/ratelimit/check/client-A?maxRequests=5&windowSeconds=60
+
+### Different client has an independent rate-limit window
+GET {{baseUrl}}/api/ratelimit/check/client-B?maxRequests=5&windowSeconds=60
+
+### Quick test: allow 2 requests per 10 seconds
+GET {{baseUrl}}/api/ratelimit/check/demo-client?maxRequests=2&windowSeconds=10
