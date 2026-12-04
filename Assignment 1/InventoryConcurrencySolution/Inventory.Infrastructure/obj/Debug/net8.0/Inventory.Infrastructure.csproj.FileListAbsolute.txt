@@ -1,0 +1,15 @@
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Infrastructure.deps.json
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Infrastructure.dll
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Infrastructure.pdb
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Domain.dll
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Domain.pdb
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.AssemblyInfo.cs
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\Inventor.89798F14.Up2Date
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.dll
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\refint\Inventory.Infrastructure.dll
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.pdb
+C:\Users\rahul\Downloads\InventoryConcurrencySolution_NET8\InventoryConcurrencySolution\Inventory.Infrastructure\obj\Debug\net8.0\ref\Inventory.Infrastructure.dll

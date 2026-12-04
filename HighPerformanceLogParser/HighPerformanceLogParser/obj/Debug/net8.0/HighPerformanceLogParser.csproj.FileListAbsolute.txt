@@ -1,0 +1,14 @@
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\bin\Debug\net8.0\HighPerformanceLogParser.exe
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\bin\Debug\net8.0\HighPerformanceLogParser.deps.json
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\bin\Debug\net8.0\HighPerformanceLogParser.runtimeconfig.json
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\bin\Debug\net8.0\HighPerformanceLogParser.dll
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\bin\Debug\net8.0\HighPerformanceLogParser.pdb
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\HighPerformanceLogParser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\HighPerformanceLogParser.AssemblyInfoInputs.cache
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\HighPerformanceLogParser.AssemblyInfo.cs
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\HighPerformanceLogParser.csproj.CoreCompileInputs.cache
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\HighPerformanceLogParser.dll
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\refint\HighPerformanceLogParser.dll
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\HighPerformanceLogParser.pdb
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\HighPerformanceLogParser.genruntimeconfig.cache
+C:\Users\rahul\source\repos\HighPerformanceLogParser\HighPerformanceLogParser\obj\Debug\net8.0\ref\HighPerformanceLogParser.dll
