@@ -28,7 +28,17 @@ yarn-error.log
 !.vscode/extensions.json
 !.vscode/mcp.json
 .history/*
+# Visual Studio
+.vs/
+**/.vs/
 
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
 # Miscellaneous
 /.angular/cache
 .sass-cache/

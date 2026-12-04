@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\rahul\\Downloads\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo.csproj",
+      "projectUniqueName": "C:\\Users\\rahul\\Documents\\GitHub\\DotNET-Refresher\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo.csproj",
       "projectName": "AsyncParallelismDemo",
-      "projectPath": "C:\\Users\\rahul\\Downloads\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo.csproj",
+      "projectPath": "C:\\Users\\rahul\\Documents\\GitHub\\DotNET-Refresher\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo.csproj",
       "packagesPath": "C:\\Users\\rahul\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\rahul\\Downloads\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo\\obj\\",
+      "outputPath": "C:\\Users\\rahul\\Documents\\GitHub\\DotNET-Refresher\\AsyncParallelismDemo\\AsyncParallelismDemo\\AsyncParallelismDemo\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\rahul\\AppData\\Roaming\\NuGet\\NuGet.Config",
